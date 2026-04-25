@@ -296,7 +296,8 @@ HTML = """
 
     <footer id="contact">
         <h2>Smart City Training Laboratory</h2>
-        <p>AI-powered IoT learning platform for TVET institutions in Rwanda.</p>
+        <p>Development of a Smart City Training Laboratory for TVET 
+Institutions in Rwanda</p>
 
         <br>
 
@@ -307,7 +308,7 @@ HTML = """
 </body>
 </html>
 """
-import os
+
 
 @app.route('/')
 def home():
@@ -315,4 +316,4 @@ def home():
 
 
 if __name__ == '__main__':
-    app.run(deb
+     app.run(debug=True) 
